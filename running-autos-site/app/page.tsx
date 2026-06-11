@@ -1,0 +1,1 @@
+export default function Home(){return(<main><h1>Running Autos</h1><p>Luxury vehicles for sale.</p></main>)}
